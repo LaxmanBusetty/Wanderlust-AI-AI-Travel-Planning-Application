@@ -1,0 +1,7 @@
+{
+  "name": "Wanderlust AI",
+  "description": "A high-fidelity AI-native travel application featuring conversational planning, real-time grounding for weather and AQI, timeline-based itineraries, and seamless booking flows.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
